@@ -1,0 +1,93 @@
+{
+ "voice": "en-US-AndrewMultilingualNeural",
+ "rate": "-6%",
+ "lines": [
+  {
+   "id": "open1",
+   "text": "Every pot in history began the same way."
+  },
+  {
+   "id": "open2",
+   "text": "A lump of wet clay. A spinning wheel. And a pair of hands."
+  },
+  {
+   "id": "hook1",
+   "text": "Paanai is a daily pottery game that lives inside a Reddit post.",
+   "say": "Pah-nye is a daily pottery game that lives inside a Reddit post."
+  },
+  {
+   "id": "hook2",
+   "text": "Every day, the subreddit gets one commission: a real vessel from a real tradition."
+  },
+  {
+   "id": "hook3",
+   "text": "A Korean moon jar. A Song dynasty meiping. A Tamil paanai.",
+   "say": "A Korean moon jar. A Song dynasty may-ping. A Tamil paanai."
+  },
+  {
+   "id": "hook4",
+   "text": "And everyone throws the same pot."
+  },
+  {
+   "id": "throw1",
+   "text": "Tap to open the clay. Then it is one natural gesture."
+  },
+  {
+   "id": "throw2",
+   "text": "Drag up to pull the wall taller and thinner. Drag sideways to swell the belly or bring in the neck."
+  },
+  {
+   "id": "throw3",
+   "text": "The glowing outline is your target. When your pot passes, Done lights up."
+  },
+  {
+   "id": "clay1",
+   "text": "And the clay behaves like clay. It dries as you work. It thins as it rises. Push too far, and it wobbles, and falls."
+  },
+  {
+   "id": "score1",
+   "text": "When you tap Done, the server takes over."
+  },
+  {
+   "id": "score2",
+   "text": "It replays every stroke from a fresh lump of clay, and scores the shape, the walls and the rules. Your score can't be faked."
+  },
+  {
+   "id": "paint1",
+   "text": "Then paint it. Bands, patterns, a coloured rim."
+  },
+  {
+   "id": "kiln1",
+   "text": "And send it to the kiln."
+  },
+  {
+   "id": "kiln2",
+   "text": "Every pot in the subreddit fires together, at midnight UTC."
+  },
+  {
+   "id": "kiln3",
+   "text": "The kiln master glazes each one, and the fire decides the rest."
+  },
+  {
+   "id": "kiln4",
+   "text": "The next day, the whole community opens the kiln together."
+  },
+  {
+   "id": "codex1",
+   "text": "Celadon. Copper red. Oil spot. Twenty-four glazes to discover, and the first potter to fire each one gets their name on it."
+  },
+  {
+   "id": "reddit1",
+   "text": "Put your pot on show. Rate other pots. Share yours on the day's post. Challenge others to beat you."
+  },
+  {
+   "id": "more1",
+   "text": "There are a hundred levels to master, and your very first pot fires in ten seconds, so you see it all on day one."
+  },
+  {
+   "id": "end1",
+   "text": "Paanai. Throw today's pot.",
+   "say": "Pah-nye. Throw today's pot."
+  }
+ ]
+}
