@@ -6,6 +6,8 @@ import { recipeToLog } from '../../../src/shared/content/recipes';
 import { replay, strokeCount } from '../../../src/shared/core/shape';
 import { encodeLog } from '../../../src/shared/core/strokes';
 import { scoreThrow, barFor } from '../../../src/shared/core/score';
+import { EFFECTS } from '../../../src/shared/core/glazes';
+import { effectColour } from '../../../src/client/app/glazeLook';
 
 const out: Record<string, unknown> = {};
 for (const c of OFFICIAL) {
@@ -29,4 +31,5 @@ for (const c of OFFICIAL) {
   };
 }
 fs.writeFileSync('video/film2/data/shapes.json', JSON.stringify(out));
+fs.writeFileSync('video/film2/data/effects.json', JSON.stringify(EFFECTS.map((e) => ({ id: e.id, name: e.name, rare: e.rare, flaw: e.flaw, kind: e.kind, colour: effectColour(e.id) }))));
 console.log(Object.keys(out).length, 'shapes');

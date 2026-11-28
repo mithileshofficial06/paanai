@@ -18,6 +18,8 @@ export const POTS = {
   'surahi-rutile': 'target=surahi&glaze=rutile&fx=amber,rutile-float',
   'onggi-ash': 'target=onggi&glaze=ash&fx=amber,ash-runs',
   'moonjar-clay': 'target=moon-jar&clay=1',
+  'paanai-clear': 'target=tamil-paanai&glaze=clear&atm=oxidation',
+  'paanai-iron': 'target=tamil-paanai&glaze=iron&atm=oxidation&fx=amber',
 };
 
 const args = process.argv.slice(2);
