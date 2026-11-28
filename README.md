@@ -14,7 +14,7 @@
   <img alt="Preact" src="https://img.shields.io/badge/Preact-signals-673AB8?logo=preact&logoColor=white">
   <img alt="Hono" src="https://img.shields.io/badge/Hono-server-E36002?logo=hono&logoColor=white">
   <img alt="Redis" src="https://img.shields.io/badge/Redis-storage-DC382D?logo=redis&logoColor=white">
-  <img alt="Tests" src="https://img.shields.io/badge/tests-61_unit_%2B_21_e2e-2EA44F?logo=vitest&logoColor=white">
+  <img alt="Tests" src="https://img.shields.io/badge/tests-61_unit_%2B_22_e2e-2EA44F?logo=vitest&logoColor=white">
   <img alt="Licence" src="https://img.shields.io/badge/licence-BSD--3--Clause-blue">
 </p>
 
@@ -23,7 +23,8 @@
   <a href="#features">Features</a> ·
   <a href="#screenshots">Screenshots</a> ·
   <a href="#fair-play">Fair play</a> ·
-  <a href="#run-it-locally">Run it</a>
+  <a href="#run-it-locally">Run it</a> ·
+  <a href="docs/README.md">Docs</a>
 </p>
 
 ---
@@ -126,7 +127,7 @@ Built with **Devvit Web** for Reddit's **Game of the Day Hackathon**.
 | **Server** | Hono and Redis |
 | **Client** | Preact with signals; three.js for the wheel, wet clay, painted and glazed pots, and the ghost replay |
 | **Feed preview** | `splash.html` loads without three.js, so the Reddit feed stays fast |
-| **Audio** | Synthesised live with Web Audio, so there are no sound files to license |
+| **Audio** | Sound effects synthesised live with Web Audio; tutorial lines recorded by the developer |
 | **Fonts** | Bagel Fat One, Fraunces and Outfit (SIL Open Font License, bundled with their licence files) |
 
 ---
@@ -144,7 +145,7 @@ npm run dev            # devvit playtest
 <details>
 <summary><b>Dev tools</b></summary>
 
-- `node tools/e2e.mjs` plays through the whole game as a new player (21 steps, harness must be running).
+- `node tools/e2e.mjs` plays through the whole game as a new player (22 steps, harness must be running).
 - `/dev/throw-lab.html?target=moon-jar` shows the wheel on its own.
 - `node tools/shoot.mjs` runs a scripted throw and takes screenshots.
 - `node tools/playthrough.mjs` clicks through every screen.
@@ -165,6 +166,12 @@ src/client/ui        glass UI kit
 ```
 
 </details>
+
+---
+
+## Documentation
+
+[Game design](docs/GAME_DESIGN.md) · [Architecture](docs/ARCHITECTURE.md) · [Server API](docs/API.md) · [Data and privacy](docs/DATA.md) · [Moderator guide](docs/MODERATION.md) · [Development](docs/DEVELOPMENT.md) · [Changelog](CHANGELOG.md)
 
 ---
 
