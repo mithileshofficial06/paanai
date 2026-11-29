@@ -52,7 +52,7 @@ export const Open: React.FC<{ s: Scene }> = ({ s }) => {
     <AbsoluteFill>
       <Backdrop ht={{ cx: 0.15, cy: 0.2, r: 0.4 }} />
       <Frame x={150} y={90} w={520} h={820} rot={-2}>
-        <Stock name="wheel_closeup" len={4} from={0} rate={0.55} />
+        <Stock name="wheel_closeup" len={4.2} from={0} rate={0.55} />
       </Frame>
       <Rise at={0.3} style={{ left: 760, top: 150, width: 1050 }}>
         <Display text={'Every pot\nin history began\nthe same way.'} size={112} />
@@ -60,7 +60,7 @@ export const Open: React.FC<{ s: Scene }> = ({ s }) => {
       {a2 > 0 && (
         <Rise at={a2 - 0.2} style={{ left: 1400, top: 520 }} dist={60}>
           <Frame x={0} y={0} w={340} h={400} rot={3}>
-            <Stock name="terracotta_village" len={78} from={8} rate={1} fps={25} />
+            <Stock name="terracotta_village" len={12} from={0} rate={1} />
           </Frame>
         </Rise>
       )}

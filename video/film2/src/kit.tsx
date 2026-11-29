@@ -223,7 +223,7 @@ export const Clip: React.FC<{ name: string; from?: number; rate?: number; style?
 };
 
 /** Real-world stock footage (30 or 25 fps), printed as a duotone. */
-export const Stock: React.FC<{ name: string; from?: number; rate?: number; fps?: number; len: number; style?: React.CSSProperties }> = ({ name, from = 0, rate = 1, fps = 30, len, style }) => {
+export const Stock: React.FC<{ name: string; from?: number; rate?: number; fps?: number; len: number; style?: React.CSSProperties }> = ({ name, from = 0, rate = 1, fps = 60, len, style }) => {
   const f = useCurrentFrame();
   const T = useT();
   const sf = Math.min(Math.floor((len - 0.1) * fps), Math.round((from + (f / 60) * rate) * fps));

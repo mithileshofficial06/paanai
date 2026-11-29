@@ -4,10 +4,11 @@ Usage: python film2/tools/master.py out/film2/riso_raw.mp4 out/Paanai_Film_Riso.
 import subprocess
 import sys
 
-import imageio_ffmpeg
+import os
 
 src, dst = sys.argv[1], sys.argv[2]
-ff = imageio_ffmpeg.get_ffmpeg_exe()
+# Remotion's bundled ffmpeg 7: its NVENC works with the installed driver (591.x); newer builds need driver 610+.
+ff = os.path.join(os.path.dirname(__file__), '..', '..', 'node_modules', '@remotion', 'compositor-win32-x64-msvc', 'ffmpeg.exe')
 cmd = [ff, '-y', '-loglevel', 'error', '-stats', '-i', src,
        '-vf', 'scale=in_range=pc:out_range=tv,format=yuv420p',
        '-color_range', 'tv', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709',
